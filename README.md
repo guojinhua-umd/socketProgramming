@@ -957,6 +957,15 @@ Consider:
 - Redundancy
 - User support
 
+## Part E: Use of AI Tools
+
+Discuss:
+
+- What AI tools (for example, chatbots, coding assistants, or AI features in an IDE) has the team used for this project, if any?
+- How did the team use them? Give one or two concrete examples (for example, brainstorming, understanding socket APIs, designing the protocol, writing or debugging code, writing tests, or writing documentation).
+- How much did the tools help the team's productivity?
+- How much did they help, or hinder, the team's learning of the socket programming and networking concepts in this project?
+ 
 ## Individual Reflection
 
 Each student should include a short individual section explaining:
