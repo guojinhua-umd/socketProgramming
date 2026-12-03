@@ -12,7 +12,6 @@ Student names have been removed (see "Anonymization" below).
 | 03 | `03_Protocol_Specification_TermTrivia.md` | Application-layer protocol specification | TermTrivia |
 | 04 | `04_Test_Plan_TermTrivia.md` | Test plan with results | TermTrivia |
 | 05 | `05_Curiosity_Report_TaskLink.docx` | Curiosity Report (revised in Phase 3) | TaskLink, household chore chart |
-| 06 | `06_Curiosity_Report_Phase1_TermTrivia.txt` | Curiosity Report (original Phase 1 version) | TermTrivia |
 | 06 | `06_Ripple_Report_QuizClash.pdf` | Ripple Report, with AI-use and individual reflections | Quiz Clash, multi-room live quiz |
 | 07 | `07_Test_Report_PartyOn.md` | Phase 3 multi-client test report | PartyOn, small-event planning |
 
