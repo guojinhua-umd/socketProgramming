@@ -101,7 +101,7 @@ Each team should assign and rotate responsibilities when practical. Possible res
 - Client implementation
 - Server implementation
 - Data model design
-- Concurrency and synchronization (Optional)
+- Concurrency and synchronization
 - Testing and quality assurance
 - Documentation and demonstration planning
 
@@ -126,7 +126,7 @@ The final server must:
 - Handle unexpected client disconnections without crashing.
 - terminate client sessions gracefully when requested.
 - Record important client and server activities in a log.
-- Synchronize access to shared mutable data when necessary. (optional)
+- Synchronize access to shared mutable data when necessary.
 - Shut down cleanly and release networking resources.
 
 ## 4.2 Client Requirements
@@ -432,7 +432,7 @@ Include:
 - Ownership: client, server, or shared
 - Validation rules
 - Whether it is mutable
-- How concurrent access will be controlled in Phase 3 (optional)
+- How concurrent access will be controlled in Phase 3
 
 If persistence is used, include a file or database schema.
 
@@ -675,7 +675,7 @@ The final server must:
 - Accept simultaneous clients.
 - Process requests from multiple clients without one client unnecessarily blocking all others.
 - Maintain shared application state.
-- Prevent race conditions and corrupted data. (optional)
+- Prevent race conditions and corrupted data.
 - Isolate most client-specific errors to the affected client session.
 - Continue serving other clients after one client disconnects.
 - assign each connection a unique identifier or session representation.
@@ -1023,44 +1023,46 @@ The README must include:
 
 # 10. Grading Rubric
 
+The complete rubric, including High, Medium, and Low criteria for every item, is in [Grading-Rubric.md](Grading-Rubric.md). The weights are summarized below.
+
 ## Phase 1: Curiosity Report and Detailed Design — 30%
 
-Excellent work demonstrates:
-
-- A clearly supported user need
-- Strong connection between features and user value
-- Specific, testable requirements
-- A protocol detailed enough for another team to implement
-- Explicit consideration of TCP message framing
-- A realistic plan for concurrency and shared state
-- Thoughtful risks, assumptions, and scalability questions
+| Criterion | Weight |
+|---|---:|
+| 1.1 Problem exploration and user evidence | 5% |
+| 1.2 Target users, user stories, and value proposition | 5% |
+| 1.3 Functional and nonfunctional requirements | 5% |
+| 1.4 Architecture and sequence diagrams | 5% |
+| 1.5 Protocol specification and message framing | 5% |
+| 1.6 Data design, risks, and initial test plan | 5% |
 
 ---
 
 ## Phase 2: One Client and One Server — 30%
 
-Excellent work:
-
-- Operates reliably without arbitrary timing assumptions
-- Correctly reconstructs protocol messages
-- Provides useful functionality
-- Handles invalid requests without crashing
-- Separates networking, protocol, and application logic
-- Includes clear setup instructions and repeatable tests
+| Criterion | Weight |
+|---|---:|
+| 2.1 Correct TCP connection and communication | 6% |
+| 2.2 Protocol and message-framing implementation | 6% |
+| 2.3 Meaningful application functionality | 6% |
+| 2.4 Input validation and error handling | 5% |
+| 2.5 Logging, graceful termination, and resource cleanup | 3% |
+| 2.6 Code quality, testing, documentation, and demonstration | 4% |
 
 ---
 
 ## Phase 3: Multiple Clients and One Server — 40%
 
-Excellent work:
-
-- Supports simultaneous clients predictably
-- Protects shared data from races and corruption (Optional)
-- Keeps serving active clients when another fails
-- Demonstrates deliberate conflict-resolution behavior
-- Provides evidence from concurrency and stress tests
-- Clearly identifies scalability limits
-- Connects technical decisions to user and stakeholder value
+| Criterion | Weight |
+|---|---:|
+| 3.1 Multiple simultaneous client support | 7% |
+| 3.2 Shared-state correctness and synchronization | 7% |
+| 3.3 Reliability and failure isolation | 5% |
+| 3.4 Final functionality and user value | 5% |
+| 3.5 Concurrent, failure, and load testing | 5% |
+| 3.6 Final demonstration | 4% |
+| 3.7 Scalability analysis | 3% |
+| 3.8 Final documentation and Ripple Report | 4% |
 
 ---
 
